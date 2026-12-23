@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Simple Interest Calculator</title><link rel="stylesheet" href="style.css"></head>
+<body>
+  <main class="calculator">
+    <h1>Simple Interest Calculator</h1>
+    <label for="principal">Principal Amount (₹)</label><input id="principal" type="number" min="0" step="any" placeholder="Enter principal">
+    <label for="rate">Rate (% per year)</label><input id="rate" type="number" min="0" step="any" placeholder="Enter rate">
+    <label for="time">Time (years)</label><input id="time" type="number" min="0" step="any" placeholder="Enter time">
+    <button id="calculate">Calculate Interest</button>
+    <p id="result" aria-live="polite">Enter values to calculate simple interest.</p>
+  </main>
+  <script type="module" src="main.js"></script>
+</body>
+</html>

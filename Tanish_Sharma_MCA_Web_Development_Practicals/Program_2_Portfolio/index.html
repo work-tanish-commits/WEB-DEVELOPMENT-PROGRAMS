@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tanish Sharma | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Internal CSS example */
+    .intro-tag { color: #0f766e; font-weight: 700; letter-spacing: 1px; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#home">Tanish Sharma</a>
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <p class="intro-tag">MCA STUDENT & WEB DEVELOPMENT LEARNER</p>
+      <h1>Hello, I'm Tanish Sharma.</h1>
+      <p>I enjoy learning technology and creating simple, useful web experiences.</p>
+      <a class="button" href="#projects">View My Projects</a>
+    </section>
+    <section class="section" id="projects">
+      <h2>My Projects</h2>
+      <div class="project-grid">
+        <article class="project-card"><h3>Personal Profile</h3><p>A semantic HTML page introducing myself and my education.</p></article>
+        <article class="project-card"><h3>Color Changer</h3><p>A JavaScript project that changes the page background interactively.</p></article>
+        <article class="project-card"><h3>To-Do List</h3><p>A task manager using DOM manipulation and event handling.</p></article>
+      </div>
+    </section>
+    <section class="section contact" id="contact">
+      <h2>Contact Me</h2>
+      <form action="mailto:your.email@example.com" method="post" enctype="text/plain">
+        <label for="name">Name</label><input id="name" name="name" required>
+        <label for="email">Email</label><input id="email" name="email" type="email" required>
+        <label for="message">Message</label><textarea id="message" name="message" rows="5" required></textarea>
+        <button class="button" type="submit">Send Message</button>
+      </form>
+      <p class="hint">Replace the sample email in the form action with your own email address.</p>
+    </section>
+  </main>
+  <footer>© 2026 Tanish Sharma | MCA</footer>
+</body>
+</html>

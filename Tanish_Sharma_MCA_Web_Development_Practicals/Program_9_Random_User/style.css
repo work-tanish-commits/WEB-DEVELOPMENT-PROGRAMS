@@ -1,0 +1,4 @@
+body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #f0fdf4; font-family: Arial, sans-serif; }
+.user-card { width: min(90%, 420px); padding: 30px; text-align: center; background: white; border-radius: 14px; box-shadow: 0 8px 25px #14532d18; }
+img { border-radius: 50%; object-fit: cover; }
+button { padding: 12px 18px; border: 0; border-radius: 7px; background: #15803d; color: white; cursor: pointer; }
